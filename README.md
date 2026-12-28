@@ -3,7 +3,7 @@
 > 🇫🇷 **Je transforme des processus métiers complexes en applications, automatisations et tableaux de bord simples à utiliser.**  
 > *🇬🇧 I turn complex business processes into simple applications, automations and dashboards.*
 
-[⚡ Power Platform](https://github.com/jeffersonkuku/jefferson-Mawapanga-Saku) · [📊 Power BI](https://github.com/jeffersonkuku/powerbi-portfolio-projects) · [💼 LinkedIn](https://www.linkedin.com/in/jefferson-mawapanga-saku-604b72191/)
+[🎬 Portfolio](https://jeffersonkuku.github.io) · [⚡ Power Platform](https://github.com/jeffersonkuku/jefferson-Mawapanga-Saku) · [📊 Power BI](https://github.com/jeffersonkuku/powerbi-portfolio-projects) · [💼 LinkedIn](https://www.linkedin.com/in/jefferson-mawapanga-saku-604b72191/)
 
 ---
 
@@ -20,76 +20,15 @@ flowchart LR
     D --> E[Suivi & décision<br/>Follow-up & decision]
 ```
 
-## 🧩 Tous mes projets / All my projects
+## 🧩 Mes huit projets / My eight projects
 
-🇫🇷 Chaque carte résume **le problème**, **la solution** et **le fonctionnement**. Clique ensuite sur le projet pour voir l’explication complète image par image.  
-*🇬🇧 Each card summarises **the problem**, **the solution** and **how it works**. Open a project to see the full image-by-image walkthrough.*
+**[🎬 Regarder les vidéos sur mon portfolio / Watch the videos](https://jeffersonkuku.github.io)** · Un clic sur une image ouvre l’explication complète.
 
 <table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/jeffersonkuku/jefferson-Mawapanga-Saku/tree/main/projects/power-platform-ticketing-system"><img src="https://img.youtube.com/vi/_jR8T9s2VUE/maxresdefault.jpg" alt="Ticketing & Request Management" width="100%"></a>
-<br><strong>Ticketing & Request Management</strong>
-<br>🇫🇷 Centraliser une demande, son responsable, ses documents, ses e-mails et son historique.
-<br><em>🇬🇧 Centralise a request, its owner, documents, e-mails and history.</em>
-<br><br><code>Demande → équipe → traitement → historique / Request → team → processing → history</code>
-<br><br><a href="https://github.com/jeffersonkuku/jefferson-Mawapanga-Saku/tree/main/projects/power-platform-ticketing-system"><strong>Voir le projet / Open project →</strong></a>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/jeffersonkuku/jefferson-Mawapanga-Saku/tree/main/projects/building-operations-hub"><img src="https://img.youtube.com/vi/Y15BCn_i-fo/maxresdefault.jpg" alt="Building Operations Hub" width="100%"></a>
-<br><strong>Building Operations Hub</strong>
-<br>🇫🇷 Guider un technicien jusqu’à la bonne procédure ou au bon contact terrain.
-<br><em>🇬🇧 Guide a technician to the right field procedure or contact.</em>
-<br><br><code>Site → bâtiment → zone → équipement → action / Site → building → zone → equipment → action</code>
-<br><br><a href="https://github.com/jeffersonkuku/jefferson-Mawapanga-Saku/tree/main/projects/building-operations-hub"><strong>Voir le projet / Open project →</strong></a>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-procurement-financial-control-tower"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-procurement-financial-control-tower/assets/executive-procurement-control-tower.png" alt="Procurement & Financial Control Tower" width="100%"></a>
-<br><strong>Procurement & Financial Control Tower</strong>
-<br>🇫🇷 Réunir budget, dépenses, engagements et risques fournisseurs dans un cockpit.
-<br><em>🇬🇧 Bring budget, spend, commitments and supplier risk into one cockpit.</em>
-<br><br><code>Données → KPI → exceptions → décision / Data → KPIs → exceptions → decision</code>
-<br><br><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-procurement-financial-control-tower"><strong>Voir le projet / Open project →</strong></a>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-sla-penalties-portfolio"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-sla-penalties-portfolio/assets/benchmark-sla-sites-equipes.jpg" alt="SLA & Penalties Operations" width="100%"></a>
-<br><strong>SLA & Penalties Operations</strong>
-<br>🇫🇷 Mesurer les délais, le backlog et le risque SLA sans masquer les cas extrêmes.
-<br><em>🇬🇧 Measure delays, backlog and SLA risk without hiding extreme cases.</em>
-<br><br><code>Interventions → SLA → écarts → risque / Work orders → SLA → gaps → risk</code>
-<br><br><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-sla-penalties-portfolio"><strong>Voir le projet / Open project →</strong></a>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-p2-consumables-financial-monitoring"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-p2-consumables-financial-monitoring/assets/01-subcontracting-invoicing-overview.png" alt="P2 Financial Monitoring" width="100%"></a>
-<br><strong>P2 Financial Monitoring</strong>
-<br>🇫🇷 Comparer commandes, factures, sous-traitance et budgets dans un même suivi.
-<br><em>🇬🇧 Compare orders, invoices, subcontracting and budgets in one monitoring view.</em>
-<br><br><code>Commandé → facturé → consommé → restant / Ordered → invoiced → consumed → remaining</code>
-<br><br><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-p2-consumables-financial-monitoring"><strong>Voir le projet / Open project →</strong></a>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-financial-pilotage-portfolio"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-financial-pilotage-portfolio/assets/pilotage-financier.png" alt="Financial Pilotage" width="100%"></a>
-<br><strong>Financial Pilotage</strong>
-<br>🇫🇷 Passer de la vision financière globale jusqu’au détail de la commande.
-<br><em>🇬🇧 Move from the financial overview down to individual purchase-order detail.</em>
-<br><br><code>Budget → fournisseurs → commandes → détail / Budget → suppliers → orders → detail</code>
-<br><br><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-financial-pilotage-portfolio"><strong>Voir le projet / Open project →</strong></a>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-procurement-budget-portfolio"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-procurement-budget-portfolio/assets/procurement-budget-consumables.jpg" alt="Procurement & Budget" width="100%"></a>
-<br><strong>Procurement & Budget</strong>
-<br>🇫🇷 Suivre la consommation budgétaire et les commandes récentes ou récurrentes.
-<br><em>🇬🇧 Track budget consumption and recent or recurring purchase orders.</em>
-<br><br><code>Budget → commandes → consommé → restant / Budget → orders → consumed → remaining</code>
-<br><br><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-procurement-budget-portfolio"><strong>Voir le projet / Open project →</strong></a>
-</td>
-<td width="33%"></td><td width="33%"></td>
-</tr>
-
+<tr><td width="50%" valign="top"><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-maintenance-3d-portfolio"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-maintenance-3d-portfolio/images/02-site.webp" alt="Des bâtiments en 3D" width="100%"></a><br><strong>Des bâtiments en 3D</strong><br>Se promener dans les bâtiments, et savoir ce qui s’arrête si un appareil casse.<br><em>Walk through buildings in 3D.</em></td><td width="50%" valign="top"><a href="https://github.com/jeffersonkuku/jefferson-Mawapanga-Saku/tree/main/projects/power-platform-ticketing-system"><img src="https://raw.githubusercontent.com/jeffersonkuku/jefferson-Mawapanga-Saku/main/projects/power-platform-ticketing-system/assets/affiche.webp" alt="Suivi des demandes" width="100%"></a><br><strong>Suivi des demandes</strong><br>Une seule application pour créer, confier et suivre chaque demande.<br><em>One app to create, assign and follow every request.</em></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/jeffersonkuku/jefferson-Mawapanga-Saku/tree/main/projects/building-operations-hub"><img src="https://raw.githubusercontent.com/jeffersonkuku/jefferson-Mawapanga-Saku/main/projects/building-operations-hub/assets/affiche.webp" alt="Guide pour les techniciens" width="100%"></a><br><strong>Guide pour les techniciens</strong><br>Le site, l’appareil, puis la bonne procédure ou le bon contact.<br><em>From the site to the right procedure.</em></td><td width="50%" valign="top"><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-procurement-financial-control-tower"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-procurement-financial-control-tower/images/1-decider.webp" alt="Tour de contrôle des achats" width="100%"></a><br><strong>Tour de contrôle des achats</strong><br>Cocher ses choix, et voir si l’année finit sous le budget.<br><em>Tick choices and see if the year ends under budget.</em></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-sla-penalties-portfolio"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-sla-penalties-portfolio/images/1-matin.webp" alt="Délais et pénalités" width="100%"></a><br><strong>Délais et pénalités</strong><br>Trouver l’ordre de passage qui coûte le moins.<br><em>Find the cheapest order of work.</em></td><td width="50%" valign="top"><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-p2-consumables-financial-monitoring"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-p2-consumables-financial-monitoring/images/1-payer.webp" alt="Achats et sous-traitance" width="100%"></a><br><strong>Achats et sous-traitance</strong><br>Payer, bloquer, appeler ou renégocier.<br><em>Pay, hold, call or renegotiate.</em></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-financial-pilotage-portfolio"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-financial-pilotage-portfolio/images/2-banque.webp" alt="Pilotage financier" width="100%"></a><br><strong>Pilotage financier</strong><br>Trouver la raison d’un écart, et garder de l’argent en banque.<br><em>Explain a gap and protect the cash.</em></td><td width="50%" valign="top"><a href="https://github.com/jeffersonkuku/powerbi-portfolio-projects/tree/main/powerbi-procurement-budget-portfolio"><img src="https://raw.githubusercontent.com/jeffersonkuku/powerbi-portfolio-projects/main/powerbi-procurement-budget-portfolio/images/1-reservoir.webp" alt="Budget des consommables" width="100%"></a><br><strong>Budget des consommables</strong><br>Voir le jour où le budget sera vide, et l’éviter.<br><em>See the day the budget runs dry.</em></td></tr>
 </table>
 
 ---

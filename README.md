@@ -1,5 +1,7 @@
 # Jefferson Mawapanga Saku
 
+🇫🇷 Français · [🇬🇧 English](https://github.com/jeffersonkuku/jeffersonkuku/blob/main/README.en.md)
+
 > 🇫🇷 **Je transforme des processus métiers complexes en applications, automatisations et tableaux de bord simples à utiliser.**  
 > *🇬🇧 I turn complex business processes into simple applications, automations and dashboards.*
 
